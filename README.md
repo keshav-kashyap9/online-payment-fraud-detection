@@ -104,7 +104,7 @@ The following results were obtained on the held-out test dataset.
 
 ## 🖥️ Streamlit Dashboard
 
-**Live Demo:** Coming soon.
+**Live Demo:** [Try the Online Payment Fraud Detection App](https://online-payment-fraud-detection-keshav.streamlit.app/)
 
 The application allows users to:
 
