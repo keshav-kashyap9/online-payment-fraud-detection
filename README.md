@@ -104,6 +104,8 @@ The following results were obtained on the held-out test dataset.
 
 ## 🖥️ Streamlit Dashboard
 
+**Live Demo:** Coming soon.
+
 The application allows users to:
 
 - Enter a transaction step.
@@ -123,31 +125,33 @@ The application allows users to:
 
 All three scores were below the selected threshold of 0.9850.
 
-*Note: Model scores are not calibrated probabilities and should be interpreted as relative model scores.*
+*Note: Model scores are not calibrated probabilities. They represent the model's output scores and should not be interpreted as actual fraud probabilities.*
 
 ## 📁 Project Structure
 
 ```text
 Online-Payment-Fraud-Detection/
 │
-├── data/
-│   └── .gitkeep
-│
 ├── models/
-│   ├── fraud_random_forest.joblib
+│   ├── decision_threshold.joblib
 │   ├── feature_columns.joblib
-│   └── decision_threshold.joblib
+│   └── fraud_random_forest.joblib
 │
 ├── results/
-│   └── .gitkeep
+│   ├── confusion_matrix.png
+│   ├── feature_importance.png
+│   ├── precision_recall_curve.png
+│   ├── roc_curve.png
+│   └── threshold_comparison.csv
 │
-├── app.py
-├── inspect_dataset.py
 ├── analyze_fraud.py
+├── app.py
+├── evaluate_model.py
+├── inspect_dataset.py
+├── online_payment.py
+├── predict.py
 ├── prepare_dataset.py
 ├── train_model.py
-├── evaluate_model.py
-├── predict.py
 │
 ├── requirements.txt
 ├── .gitignore
